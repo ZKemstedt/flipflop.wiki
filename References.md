@@ -1,5 +1,2 @@
-### -Core modules
-### -Plugins
-### -Other
-
+**Core modules** | **Plugins** | **Other**
 ***
