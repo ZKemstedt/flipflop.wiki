@@ -1,4 +1,4 @@
-### [FlipFlop - A minecraft server project](https://github.com/ZKemstedt/flipflop/wiki/FlipFlop---A-minecraft-server-project)
+**[FlipFlop - A minecraft server project](https://github.com/ZKemstedt/flipflop/wiki/FlipFlop---A-minecraft-server-project)**
 ## [References](https://github.com/ZKemstedt/flipflop/wiki/References)
 _Content_: **Core modules** | **Plugins** | **Other**
 ## [Deployment](https://github.com/ZKemstedt/flipflop/wiki/Deployment)
