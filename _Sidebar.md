@@ -1,5 +1,5 @@
 # Titles:
-## References
+## [References](https://github.com/ZKemstedt/flipflop/wiki/References)
 1. ### -Core modules
 1. ### -Plugins
 1. ### -Other
