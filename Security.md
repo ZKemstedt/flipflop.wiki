@@ -1,7 +1,7 @@
 **[Users](#Users)** | **[Network](#Network)** | **[Accessibility](#Accessibility)** | **[Backup](#Backup)** | **[Risk-Analysis](#Risk-Analysis)**
 ***
 ### Users
-Only one admin user exists on the production server however administration of the minecraft server itself can be accessed and managed by authenticated users over SSH via the RCON-CLI prompt.  <br>
+Only one admin user exists on the production server however administration of the minecraft server itself can be accessed and managed by authenticated users over SSH via the [RCON-CLI](https://github.com/itzg/rcon-cli) prompt.  <br>
 We considered this to be the most secure way to manage the server despite detracting from its serviceability
 ### Network
 Ports have been opened for neccessary application such as SSH, DynMap and the Minecraft server. For security reasons ports will be discluded in the wiki. 
