@@ -1,1 +1,1 @@
-something
+The way we monitor events at the moment is through logs. The man feed for theese are from the coreprotect module
