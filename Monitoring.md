@@ -1,1 +1,1 @@
-The way we monitor events at the moment is through logs. The logs are produced from coreprotect
+The way we monitor events at the moment is through logs. The logs are produced by coreprotect
